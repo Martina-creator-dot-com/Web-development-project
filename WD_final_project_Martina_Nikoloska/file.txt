@@ -1,0 +1,16 @@
+CREATE DATABASE vitos_pizza1;
+USE vitos_pizza1;
+CREATE TABLE pizzas(
+pizza_id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY,
+title VARCHAR (255),
+ingredients VARCHAR (255),
+email VARCHAR (255),
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+INDEX (email)
+) ENGINE=InnoDB CHARSET=utf8;
+GRANT ALL ON vitos_pizza.* TO 'your_name'@'localhost' IDENTIFIED BY 'your_password';
+GRANT ALL ON vitos_pizza.* TO 'your_name'@'127.0.0.1' IDENTIFIED BY 'your_password';
+INSERT INTO pizzas (pizza_id, title, ingredients, email, created_at) VALUES
+(1, 'Margherita', 'Tomato, Mozzarella, Basil', 'nikoloskamartina411@gmail.com', CURRENT_TIMESTAMP);
+INSERT INTO pizzas (pizza_id, title, ingredients, email, created_at) VALUES
+(2, 'Pepperoni', 'Tomato, Mozzarella, Pepperoni', 'nikoloskamarijana34@gmail.com', CURRENT_TIMESTAMP);
